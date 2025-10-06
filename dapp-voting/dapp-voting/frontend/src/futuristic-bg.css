@@ -1,0 +1,41 @@
+/* Estilos para el fondo de video */
+.futuristic-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Ajustes para el contenido sobre el fondo */
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+/* Ajustes para mejorar la legibilidad del texto sobre el fondo */
+.content-wrapper h1, 
+.content-wrapper h2, 
+.content-wrapper h3 {
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
